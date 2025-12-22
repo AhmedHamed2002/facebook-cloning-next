@@ -60,7 +60,7 @@ The frontend is developed using **Next.js** and the backend is built with **Node
 
 ## 📌 Folder Structure
 ```bach
-TechBook-Store/
+Facebook Cloning/
 ├── src/
 │   ├── app/
 │   │   ├── (routes)/                
@@ -98,6 +98,20 @@ SweetAlert2 (for alerts)
 LocalStorage API
 
 --- 
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/facebook-backend.git
+   cd facebook-cloning-next
+
+2. **Install dependencies**
+   npm install
+
+3. **Run the server**
+  npm run  dev
+
 
 ## **👨‍💻 Developer**
 
